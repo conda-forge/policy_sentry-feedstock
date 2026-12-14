@@ -1,5 +1,5 @@
 {% set name = "policy_sentry" %}
-{% set version = "0.15.2" %}
+{% set version = "0.17.0" %}
 
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/policy_sentry-{{ version }}.tar.gz
-  sha256: 6e16f059dde400c856815be9368052102993499e66754207f9a9a1cdcf996dd2
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/policy_sentry-{{ version }}.tar.gz
+  sha256: e2396bf05a0cf1d979dea4df61cc91918d12337034a85102f0f754dbac0da2b4
 
 build:
   number: 0
